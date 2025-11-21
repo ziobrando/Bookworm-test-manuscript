@@ -4,13 +4,17 @@ SECTION-First Part.md
 
 Chapter 1.md
 Chapter 2.md
-
-Chepter 3.md
+Chapter 3.md
+Duplicated Chapter.md
 
 Missing Chapter.md
 
 Missing_Chapter_underscore.md
 
+SECTION-Missing Second Part.md
+
+Duplicated Chapter.md
+Chapter 4.md
 
 # Commented_Chapter.md
 
